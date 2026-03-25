@@ -1,2 +1,2 @@
 # git-test
-this is a tst for git learning
+this is a test for git learning
